@@ -2,6 +2,10 @@
 
 Agent skills **optimized specifically for Muse** (Meta's personal AI agent, Muse Spark) — not generic prompts copied from elsewhere.
 
+**Tried and tested:** every skill here was measured on held-out questions before adoption — the scores below are real, including the failures we did not ship.
+
+**Suggestions and complaints are welcome.** If a skill misbehaves on your Muse, or you have an idea to make one better, [open an issue](../../issues) — freely, no formality. Real-use reports are exactly what improves these skills.
+
 Every skill here earned its place through measured evaluation:
 
 - A teacher model proposes edits to the skill.
