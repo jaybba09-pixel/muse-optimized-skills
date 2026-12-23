@@ -13,4 +13,6 @@ Gate: deterministic; held-out improvement required, regressions block adoption.
 | general-finishing-work | 32 | 0.236 | 0.226 | 4 / 2 / 6 | REJECT, not shipped |
 | general-receiving-feedback | 32 | 0.271 | 0.274 | 3 / 5 / 4 | REJECT, not shipped |
 
+| general-dispatching-parallel | 32 | 0.316 | 0.333 | 6 / 1 / 5 | REJECT, not shipped |
+
 Rejected skills are listed on purpose: the method only means something if failures stay visible.
