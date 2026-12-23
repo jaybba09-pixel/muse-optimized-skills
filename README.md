@@ -1,0 +1,34 @@
+# Muse-Optimized Skills
+
+Agent skills **optimized specifically for Muse** (Meta's personal AI agent, Muse Spark) — not generic prompts copied from elsewhere.
+
+Every skill here earned its place through measured evaluation:
+
+- A teacher model proposes edits to the skill.
+- A student model answers held-out questions (questions the teacher never saw) before and after the edits.
+- Edits are adopted only if the held-out score improves with **zero regressions**.
+- Rejected edits are not shipped. Scores below are the real numbers, including the small samples.
+
+## Skills
+
+| Skill | What it does | Held-out score | Questions | Status |
+|---|---|---|---|---|
+| [general-systematic-debugging](skills/general-systematic-debugging/SKILL.md) | Root cause before fixes, for any problem | 0.285 → 0.375 | 16 (10 train / 6 held-out) | Adopted 2026-12-23 |
+| [general-requesting-review](skills/general-requesting-review/SKILL.md) | Ask for review that actually catches problems | 0.250 → 0.323 | 32 (20 train / 12 held-out) | Adopted 2026-12-23 |
+
+Scores are fraction of strict judge checks passed per answer. They are one sample each — honest numbers, not marketing.
+
+## Why Muse-specific?
+
+Muse works as a personal agent with memory, tools, a browser, and a long-running relationship with one user. These skills are tuned for that setting: matching the user's language and register, surfacing evidence before conclusions, warning about pitfalls before irreversible steps, and never acting on the user's behalf without approval. A skill tuned for a generic coding assistant behaves differently; these are measured on Muse-style tasks drawn from real use.
+
+## Method
+
+1. Questions are written from real tasks, at high difficulty (traps, conflicting evidence, false-success signals).
+2. The teacher sees only the training questions and the student's failures.
+3. The gate is deterministic code, not an AI judge: held-out score must improve, no held-out question may regress (one regression forgiven only on a large gain).
+4. Only then are edits adopted, after human approval.
+
+## License
+
+MIT for the skill text and evaluation material in this repository. The debugging/review methodology is inspired by the Superpowers skill tradition; these are rewritten, Muse-specific versions, not copies.

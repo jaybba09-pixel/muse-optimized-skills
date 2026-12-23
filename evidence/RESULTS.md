@@ -1,0 +1,15 @@
+# Evaluation results (2026-12-23)
+
+Teacher: Gemini 4 Neon. Student: auto:smartest (routed model counted where records allowed).
+Gate: deterministic; held-out improvement required, regressions block adoption.
+
+| Skill | Questions | Baseline | Candidate | Improved / Same / Regressed | Verdict |
+|---|---|---|---|---|---|
+| general-systematic-debugging | 16 | 0.285 | 0.375 | 5 / 1 / 0 | ACCEPT, adopted |
+| general-requesting-review | 32 | 0.250 | 0.323 | 8 / 4 / 0 | ACCEPT, adopted |
+| general-brainstorming | 16 | 0.111 | 0.111 | — | REJECT, not shipped |
+| general-executing-plans | 16 | 0.333 | 0.264 | 1 / 2 / 3 | REJECT, not shipped |
+| general-verification | 16 | 0.347 | 0.174 | 0 / 0 / 6 | REJECT, not shipped |
+| general-receiving-feedback | 32 | 0.271 | 0.274 | 3 / 5 / 4 | REJECT, not shipped |
+
+Rejected skills are listed on purpose: the method only means something if failures stay visible.
