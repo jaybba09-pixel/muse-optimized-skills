@@ -18,4 +18,6 @@ Gate: deterministic; held-out improvement required, regressions block adoption.
 | general-subagent-driven | 32 | 0.333 | 0.392 | 10 / 1 / 1 | REJECT (gain below forgiveness threshold), not shipped |
 | general-criteria-first | 32 | 0.236 | 0.243 | 5 / 1 / 6 | REJECT, not shipped |
 
+| general-using-superpowers (Spark student) | 32 | 0.184 | 0.243 | 7 / 0 / 5 | REJECT, not shipped |
+
 Rejected skills are listed on purpose: the method only means something if failures stay visible.
