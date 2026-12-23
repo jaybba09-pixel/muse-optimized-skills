@@ -32,3 +32,11 @@ Muse works as a personal agent with memory, tools, a browser, and a long-running
 ## License
 
 MIT for the skill text and evaluation material in this repository. The debugging/review methodology is inspired by the Superpowers skill tradition; these are rewritten, Muse-specific versions, not copies.
+
+## How to use
+
+Copy a skill folder into your Muse custom skills directory, or paste the `SKILL.md` content into a skill your Muse can load. Each skill is a single self-contained file — no dependencies, no scripts, no network calls.
+
+## Contributing
+
+Issues and pull requests are welcome. If you test a skill on your Muse and it behaves differently, open an issue with the task and what happened — real-use evidence is exactly what this repository runs on.
