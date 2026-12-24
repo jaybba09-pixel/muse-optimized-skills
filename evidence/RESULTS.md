@@ -76,7 +76,7 @@ salvage and ordering rule for partial failures; verdict first, then dependency g
 
 The three large regressions were student instability (identity declaration,
 permission-asking, evasive answer), not content failures. The maintainer adopted
-these three edits on 2026-12-24 knowing the gate rejection. This is the one
+these three edits on 2026-12-24 knowing the gate rejection. This is a
 documented exception to the gate rule.
 
 Four improvements from the rejected subagent-driven bundle were also tested alone:
@@ -84,5 +84,19 @@ Four improvements from the rejected subagent-driven bundle were also tested alon
 | Test | Baseline | Candidate | Improved / Same / Regressed | Verdict |
 |---|---|---|---|---|
 | general-subagent-driven, 4 selected edits | 0.354 | 0.170 | 1 / 1 / 10 | REJECT, not shipped |
+
+The fixed-format edit was then dropped and the remaining three tested alone
+(delegation brief boundaries; delegable-vs-coordinator-owned criteria; worker findings
+reported separately from synthesis):
+
+| Test | Baseline | Candidate | Improved / Same / Regressed | Verdict |
+|---|---|---|---|---|
+| general-subagent-driven, 3 selected edits | 0.354 | 0.295 | 3 / 2 / 7 | REJECT, adopted by maintainer decision |
+
+Dropping the fixed format improved the candidate (0.170 → 0.295) but it stayed below
+baseline. Three large regressions were student identity-declaration instability; the
+rest were boundary-heavy answers losing strict judge keywords. The maintainer adopted
+these three edits on 2026-12-24 knowing the gate rejection, judging them real lessons
+the keyword judge measures poorly. Documented exception, not hidden.
 
 Rejected skills are listed on purpose: the method only means something if failures stay visible.

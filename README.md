@@ -11,7 +11,7 @@ Every skill here earned its place through measured evaluation:
 - A teacher model proposes edits to the skill.
 - A student model answers held-out questions (questions the teacher never saw) before and after the edits.
 - Edits are adopted only if the held-out score improves with **zero regressions** (one regression forgiven only on a large gain).
-- Rejected edits are not shipped — with one documented exception below, adopted by the maintainer's explicit decision after a gate rejection, with the numbers shown. Scores below are the real numbers, including the small samples.
+- Rejected edits are not shipped — with documented exceptions below, adopted by the maintainer's explicit decision after gate rejections, with the numbers shown. Scores below are the real numbers, including the small samples.
 
 ## Skills
 
@@ -23,10 +23,21 @@ Every skill here earned its place through measured evaluation:
 | [general-agent-reach](skills/general-agent-reach/SKILL.md) | Reach the outside world and verify what you find | 0.052 → 0.153 | 32 (20 train / 12 held-out) | Adopted 2026-12-24 |
 | [general-receiving-feedback](skills/general-receiving-feedback/SKILL.md) | Take feedback, correct false premises with evidence | 0.240 → 0.472 | 24 (12 train / 12 held-out) | Adopted 2026-12-24 |
 | [general-dispatching-parallel](skills/general-dispatching-parallel/SKILL.md) | Split work to run in parallel, verdict first | 0.215 → 0.274 | 24 (12 train / 12 held-out) | Adopted 2026-12-24 by maintainer decision after gate REJECT |
+| [general-subagent-driven](skills/general-subagent-driven/SKILL.md) | Delegate to subagents with clear boundaries | 0.354 → 0.295 | 24 (12 train / 12 held-out) | Adopted 2026-12-24 by maintainer decision after gate REJECT |
 
 The receiving-feedback score is the second of two fresh samples of the same two adopted edits (first sample 0.240 → 0.410, gate-rejected on two regressions; average gain across both samples +0.201). Both samples are in the evidence file.
 
-The dispatching-parallel score is a gate **rejection**: three selected edits (classify parallel vs sequential first; salvage rule for partial failures; verdict first) improved 7 of 12 held-out questions, but 5 regressed and the gain (+0.059) was below the forgiveness threshold. The maintainer adopted it anyway, knowing the rejection, because the large regressions were student instability (an identity-declaration answer, a permission-asking answer, an evasive answer) rather than content failures. This is the one exception to the gate rule, recorded here rather than hidden.
+The dispatching-parallel score is a gate **rejection**: three selected edits (classify parallel vs sequential first; salvage rule for partial failures; verdict first) improved 7 of 12 held-out questions, but 5 regressed and the gain (+0.059) was below the forgiveness threshold. The maintainer adopted it anyway, knowing the rejection, because the large regressions were student instability (an identity-declaration answer, a permission-asking answer, an evasive answer) rather than content failures. This is an exception to the gate rule, recorded here rather than hidden.
+
+The subagent-driven score is also a gate **rejection**: three selected edits
+(delegation brief boundaries — only new scope, context and verified constraints, never
+history or secrets; delegable-vs-coordinator-owned criteria with an example; reporting a
+worker's findings separately from synthesis, with accountability stated) scored
+0.354 → 0.295, with 3 improved, 2 same and 7 regressed. The maintainer adopted them
+anyway, knowing the rejection, judging the edits to be real lessons from use that the
+keyword-check judge measures poorly — boundary-heavy answers lose judge keywords even
+when the answer is better — compounded by student identity-declaration instability on
+three questions. Recorded here rather than hidden.
 
 Scores are fraction of strict judge checks passed per answer. They are one sample each — honest numbers, not marketing.
 
