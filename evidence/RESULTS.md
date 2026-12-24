@@ -115,3 +115,4 @@ Rejected skills are listed on purpose: the method only means something if failur
   dependency-grounded recommendations): 0.326 -> 0.646, 12 improved / 0 same /
   0 regressed, gate ACCEPT, adopted 2026-12-24. One sample. The binding
   short-answer edit from the rejected bundle was left out.
+| general-requesting-review (second run) | 24 | 0.312 | 0.410 | 11 / 1 / 0 | ACCEPT, adopted 2026-12-24 |
