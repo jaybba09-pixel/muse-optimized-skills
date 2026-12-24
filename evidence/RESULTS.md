@@ -66,4 +66,23 @@ written down before closing):
 |---|---|---|---|---|
 | general-finishing-work, 3 selected edits | 0.146 | 0.212 | 7 / 2 / 3 | REJECT, not shipped |
 
+Three improvements from the rejected dispatching-parallel bundle were also tested alone
+(classify parallel vs sequential with shared state/dependencies/rate-limit pools;
+salvage and ordering rule for partial failures; verdict first, then dependency gates):
+
+| Test | Baseline | Candidate | Improved / Same / Regressed | Verdict |
+|---|---|---|---|---|
+| general-dispatching-parallel, 3 selected edits | 0.215 | 0.274 | 7 / 0 / 5 | REJECT, adopted by maintainer decision |
+
+The three large regressions were student instability (identity declaration,
+permission-asking, evasive answer), not content failures. The maintainer adopted
+these three edits on 2026-12-24 knowing the gate rejection. This is the one
+documented exception to the gate rule.
+
+Four improvements from the rejected subagent-driven bundle were also tested alone:
+
+| Test | Baseline | Candidate | Improved / Same / Regressed | Verdict |
+|---|---|---|---|---|
+| general-subagent-driven, 4 selected edits | 0.354 | 0.170 | 1 / 1 / 10 | REJECT, not shipped |
+
 Rejected skills are listed on purpose: the method only means something if failures stay visible.
