@@ -22,4 +22,9 @@ Gate: deterministic; held-out improvement required, regressions block adoption.
 
 | general-diagnosing (Spark student) | 32 | 0.142 | 0.184 | 5 / 4 / 3 | REJECT, not shipped |
 
+| general-isolated-workspace (Spark student) | 32 | 0.177 | 0.208 | 7 / 1 / 4 | REJECT, not shipped |
+| general-writing-skills (Spark student) | 32 | 0.226 | 0.264 | 4 / 2 / 6 | REJECT, not shipped |
+| general-agent-reach (Spark student) | 32 | 0.073 | 0.135 | 7 / 2 / 3 | REJECT, not shipped |
+| general-custom-connector-setup (Spark student) | 32 | 0.156 | 0.243 | 7 / 0 / 5 | REJECT, not shipped |
+
 Rejected skills are listed on purpose: the method only means something if failures stay visible.
