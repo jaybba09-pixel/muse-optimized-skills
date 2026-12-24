@@ -35,6 +35,10 @@ Muse works as a personal agent with memory, tools, a browser, and a long-running
 3. The gate is deterministic code, not an AI judge: held-out score must improve, no held-out question may regress (one regression forgiven only on a large gain).
 4. Only then are edits adopted, after human approval.
 
+## Raw run data
+
+Curious how a cycle actually runs? The full run data — question sets, cycle logs, gate reports, and proposed edits for every skill, accepted or rejected — lives in the companion repository: [skillopt-runs](https://github.com/jaybba09-pixel/skillopt-runs). Nothing is cherry-picked there; the rejects sit next to the accepts.
+
 ## License
 
 MIT for the skill text and evaluation material in this repository. The debugging/review methodology is inspired by the Superpowers skill tradition; these are rewritten, Muse-specific versions, not copies.
