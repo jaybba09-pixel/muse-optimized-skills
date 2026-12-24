@@ -28,4 +28,6 @@ Gate: deterministic; held-out improvement required, regressions block adoption.
 | general-agent-reach | 32 | 0.052 | 0.153 | 7 / 4 / 1 | ACCEPT, adopted |
 | general-custom-connector-setup | 32 | 0.264 | 0.146 | 0 / 2 / 10 | REJECT, not shipped |
 
+| general-using-superpowers | 32 | 0.201 | 0.264 | 9 / 0 / 3 | REJECT, not shipped |
+
 Rejected skills are listed on purpose: the method only means something if failures stay visible.
