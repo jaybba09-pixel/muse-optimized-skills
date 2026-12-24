@@ -25,6 +25,7 @@ Every skill here earned its place through measured evaluation:
 | [general-dispatching-parallel](skills/general-dispatching-parallel/SKILL.md) | Split work to run in parallel, verdict first | 0.215 → 0.274 | 24 (12 train / 12 held-out) | Adopted 2026-12-24 by maintainer decision after gate REJECT |
 | [general-subagent-driven](skills/general-subagent-driven/SKILL.md) | Delegate to subagents with clear boundaries | 0.354 → 0.295 | 24 (12 train / 12 held-out) | Adopted 2026-12-24 by maintainer decision after gate REJECT |
 | [general-criteria-first](skills/general-criteria-first/SKILL.md) | Define pass/fail criteria before starting work | 0.128 → 0.569 | 24 (12 train / 12 held-out) | Adopted 2026-12-24, gate ACCEPT |
+| [general-executing-plans](skills/general-executing-plans/SKILL.md) | Execute plans with checkpoints, proof, stop conditions | 0.326 → 0.646 | 24 (12 train / 12 held-out) | Adopted 2026-12-24, gate ACCEPT |
 
 The receiving-feedback score is the second of two fresh samples of the same two adopted edits (first sample 0.240 → 0.410, gate-rejected on two regressions; average gain across both samples +0.201). Both samples are in the evidence file.
 
@@ -47,6 +48,14 @@ situation) improved all 12 held-out questions, none regressed, gain +0.441. It
 is one sample against a low baseline, so the gain should be read with that in
 mind; the full-bundle run before it (0.128 → 0.257) was gate-rejected and is in
 the evidence file.
+
+The executing-plans score is also a gate **acceptance**: three selected edits
+(direct answer to every sub-question in the first two sentences; concrete
+observable checkpoint and stop criteria; recommendations grounded in
+prerequisites, dependency order and stopping criteria) improved all 12 held-out
+questions, none regressed, gain +0.320. It is one sample; the full-bundle run
+before it (0.326 → 0.330) was gate-rejected and is in the evidence file. The
+binding short-answer edit from that bundle was deliberately left out.
 
 Scores are fraction of strict judge checks passed per answer. They are one sample each — honest numbers, not marketing.
 

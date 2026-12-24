@@ -110,3 +110,8 @@ Rejected skills are listed on purpose: the method only means something if failur
 - general-executing-plans fresh 24-question run: 0.326 -> 0.330 skill candidate
   (5/2/5), memory candidate 0.302, gate REJECT. An earlier same-day run was
   cut short by quota and is not counted as evidence.
+- general-executing-plans, 3 selected edits (direct sub-question answers;
+  concrete observable checkpoint/stop criteria; prerequisite- and
+  dependency-grounded recommendations): 0.326 -> 0.646, 12 improved / 0 same /
+  0 regressed, gate ACCEPT, adopted 2026-12-24. One sample. The binding
+  short-answer edit from the rejected bundle was left out.
