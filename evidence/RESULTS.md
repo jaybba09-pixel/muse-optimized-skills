@@ -100,3 +100,13 @@ these three edits on 2026-12-24 knowing the gate rejection, judging them real le
 the keyword judge measures poorly. Documented exception, not hidden.
 
 Rejected skills are listed on purpose: the method only means something if failures stay visible.
+
+## 2026-12-24 evening — criteria-first selected edits, executing-plans fresh run
+
+- general-criteria-first, selected edits (direct answer first; concrete pass/fail
+  criteria; grounded comparisons): 0.128 -> 0.569, 12 improved / 0 same /
+  0 regressed, gate ACCEPT, adopted 2026-12-24. One sample, low baseline.
+  Full bundle before it: 0.128 -> 0.257, gate REJECT (3 regressions).
+- general-executing-plans fresh 24-question run: 0.326 -> 0.330 skill candidate
+  (5/2/5), memory candidate 0.302, gate REJECT. An earlier same-day run was
+  cut short by quota and is not counted as evidence.

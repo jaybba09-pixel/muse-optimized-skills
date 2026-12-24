@@ -24,6 +24,7 @@ Every skill here earned its place through measured evaluation:
 | [general-receiving-feedback](skills/general-receiving-feedback/SKILL.md) | Take feedback, correct false premises with evidence | 0.240 → 0.472 | 24 (12 train / 12 held-out) | Adopted 2026-12-24 |
 | [general-dispatching-parallel](skills/general-dispatching-parallel/SKILL.md) | Split work to run in parallel, verdict first | 0.215 → 0.274 | 24 (12 train / 12 held-out) | Adopted 2026-12-24 by maintainer decision after gate REJECT |
 | [general-subagent-driven](skills/general-subagent-driven/SKILL.md) | Delegate to subagents with clear boundaries | 0.354 → 0.295 | 24 (12 train / 12 held-out) | Adopted 2026-12-24 by maintainer decision after gate REJECT |
+| [general-criteria-first](skills/general-criteria-first/SKILL.md) | Define pass/fail criteria before starting work | 0.128 → 0.569 | 24 (12 train / 12 held-out) | Adopted 2026-12-24, gate ACCEPT |
 
 The receiving-feedback score is the second of two fresh samples of the same two adopted edits (first sample 0.240 → 0.410, gate-rejected on two regressions; average gain across both samples +0.201). Both samples are in the evidence file.
 
@@ -38,6 +39,14 @@ anyway, knowing the rejection, judging the edits to be real lessons from use tha
 keyword-check judge measures poorly — boundary-heavy answers lose judge keywords even
 when the answer is better — compounded by student identity-declaration instability on
 three questions. Recorded here rather than hidden.
+
+The criteria-first score is a gate **acceptance**: three selected edits (direct
+complete answer in the opening lines; concrete pass/fail criteria and failure
+modes tied to the actual task; comparisons and checks grounded in the actual
+situation) improved all 12 held-out questions, none regressed, gain +0.441. It
+is one sample against a low baseline, so the gain should be read with that in
+mind; the full-bundle run before it (0.128 → 0.257) was gate-rejected and is in
+the evidence file.
 
 Scores are fraction of strict judge checks passed per answer. They are one sample each — honest numbers, not marketing.
 
