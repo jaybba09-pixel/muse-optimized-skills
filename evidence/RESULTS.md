@@ -20,4 +20,6 @@ Gate: deterministic; held-out improvement required, regressions block adoption.
 
 | general-using-superpowers (Spark student) | 32 | 0.184 | 0.243 | 7 / 0 / 5 | REJECT, not shipped |
 
+| general-diagnosing (Spark student) | 32 | 0.142 | 0.184 | 5 / 4 / 3 | REJECT, not shipped |
+
 Rejected skills are listed on purpose: the method only means something if failures stay visible.
