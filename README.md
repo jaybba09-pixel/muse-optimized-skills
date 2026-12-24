@@ -18,7 +18,7 @@ Every skill here earned its place through measured evaluation:
 | Skill | What it does | Held-out score | Questions | Status |
 |---|---|---|---|---|
 | [general-systematic-debugging](skills/general-systematic-debugging/SKILL.md) | Root cause before fixes, for any problem | 0.285 → 0.375 | 16 (10 train / 6 held-out) | Adopted 2026-12-23 |
-| [general-requesting-review](skills/general-requesting-review/SKILL.md) | Ask for review that actually catches problems | 0.250 → 0.323 | 32 (20 train / 12 held-out) | Adopted 2026-12-23 |
+| [general-requesting-review](skills/general-requesting-review/SKILL.md) | Ask for review that actually catches problems | 0.250 → 0.323, then 0.312 → 0.410 | 32, then 24 (12 train / 12 held-out) | Adopted 2026-12-23, updated 2026-12-24 (second run gate accept, 11 improved, 0 regressed) |
 | [general-isolated-workspace](skills/general-isolated-workspace/SKILL.md) | Work in isolation so the real thing stays safe | 0.344 → 0.406 | 32 (20 train / 12 held-out) | Adopted 2026-12-24 |
 | [general-agent-reach](skills/general-agent-reach/SKILL.md) | Reach the outside world and verify what you find | 0.052 → 0.153 | 32 (20 train / 12 held-out) | Adopted 2026-12-24 |
 | [general-receiving-feedback](skills/general-receiving-feedback/SKILL.md) | Take feedback, correct false premises with evidence | 0.240 → 0.472 | 24 (12 train / 12 held-out) | Adopted 2026-12-24 |
