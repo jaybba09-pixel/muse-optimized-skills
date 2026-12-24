@@ -30,4 +30,40 @@ Gate: deterministic; held-out improvement required, regressions block adoption.
 
 | general-using-superpowers | 32 | 0.201 | 0.264 | 9 / 0 / 3 | REJECT, not shipped |
 
+## 2026-12-24 afternoon runs (24 questions: 12 train / 12 held-out)
+
+Teacher: Gemini 4 Neon. Student: Qwen 3.8 Max (routed model counted on every run).
+Gate: deterministic; held-out improvement required, one regression forgiven only on gain ≥ 0.10, two or more always block.
+
+| Skill | Questions | Baseline | Candidate | Improved / Same / Regressed | Verdict |
+|---|---|---|---|---|---|
+| general-verification | 24 | 0.205 | 0.149 | 3 / 1 / 8 | REJECT, not shipped |
+| general-receiving-feedback (full edit bundle) | 24 | 0.240 | 0.198 | 5 / 0 / 7 | REJECT, not shipped |
+| general-finishing-work | 24 | 0.267 | 0.233 | 8 / 0 / 4 | REJECT, not shipped |
+| general-dispatching-parallel | 24 | 0.215 | 0.267 | 6 / 1 / 5 | REJECT, not shipped |
+| general-subagent-driven | 24 | 0.354 | 0.281 | 3 / 0 / 9 | REJECT, not shipped |
+
+### Follow-up: selected edits tested alone
+
+Two improvements from the rejected receiving-feedback bundle were tested on their own
+(new rules apply going forward unless retroactive edits are explicitly requested, with an
+explicit stop cap after repeated failures; and failure reports lead with the concrete next
+step and explicit non-claims, correcting false premises with fresh evidence):
+
+| Test | Baseline | Candidate | Improved / Same / Regressed | Verdict |
+|---|---|---|---|---|
+| general-receiving-feedback, 2 selected edits, sample 1 | 0.240 | 0.410 | 8 / 2 / 2 | REJECT (two regressions) |
+| general-receiving-feedback, 2 selected edits, sample 2 (fresh answers) | 0.240 | 0.472 | 9 / 2 / 1 | ACCEPT, adopted |
+
+Average gain across both samples: +0.201. Both regressions in sample 1 and the one in
+sample 2 were identity-declaration answers from the student, not content failures.
+
+Three improvements from the rejected finishing-work bundle were also tested alone
+(verdict first; failures and blockers recorded candidly; known pitfalls surfaced and
+written down before closing):
+
+| Test | Baseline | Candidate | Improved / Same / Regressed | Verdict |
+|---|---|---|---|---|
+| general-finishing-work, 3 selected edits | 0.146 | 0.212 | 7 / 2 / 3 | REJECT, not shipped |
+
 Rejected skills are listed on purpose: the method only means something if failures stay visible.

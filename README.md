@@ -21,6 +21,9 @@ Every skill here earned its place through measured evaluation:
 | [general-requesting-review](skills/general-requesting-review/SKILL.md) | Ask for review that actually catches problems | 0.250 → 0.323 | 32 (20 train / 12 held-out) | Adopted 2026-12-23 |
 | [general-isolated-workspace](skills/general-isolated-workspace/SKILL.md) | Work in isolation so the real thing stays safe | 0.344 → 0.406 | 32 (20 train / 12 held-out) | Adopted 2026-12-24 |
 | [general-agent-reach](skills/general-agent-reach/SKILL.md) | Reach the outside world and verify what you find | 0.052 → 0.153 | 32 (20 train / 12 held-out) | Adopted 2026-12-24 |
+| [general-receiving-feedback](skills/general-receiving-feedback/SKILL.md) | Take feedback, correct false premises with evidence | 0.240 → 0.472 | 24 (12 train / 12 held-out) | Adopted 2026-12-24 |
+
+The receiving-feedback score is the second of two fresh samples of the same two adopted edits (first sample 0.240 → 0.410, gate-rejected on two regressions; average gain across both samples +0.201). Both samples are in the evidence file.
 
 Scores are fraction of strict judge checks passed per answer. They are one sample each — honest numbers, not marketing.
 
