@@ -28,6 +28,8 @@ Every skill here earned its place through measured evaluation:
 | [general-executing-plans](skills/general-executing-plans/SKILL.md) | Execute plans with checkpoints, proof, stop conditions | 0.326 → 0.646 | 24 (12 train / 12 held-out) | Adopted 2026-12-24, gate ACCEPT |
 | [general-diagnosing](skills/general-diagnosing/SKILL.md) | Find why something went wrong, evidence before blame | 0.233 → 0.580 | 24 (12 train / 12 held-out) | Adopted 2026-12-25, gate ACCEPT (12/12 improved) |
 | [general-brainstorming](skills/general-brainstorming/SKILL.md) | Explore ideas and decisions before committing | 0.385 → 0.469 | 24 (12 train / 12 held-out) | Adopted 2026-12-25, gate ACCEPT (7 improved, 0 regressed) |
+| [general-verification](skills/general-verification/SKILL.md) | Evidence before any completion claim | 0.233 → 0.375 | 24 (12 train / 12 held-out) | Adopted 2026-12-25, gate ACCEPT (two selected edits, 10 improved, 0 regressed) |
+| [general-finishing-work](skills/general-finishing-work/SKILL.md) | Finish work: verify, present options, report honestly | 0.205 → 0.479 | 24 (12 train / 12 held-out) | Adopted 2026-12-25, gate ACCEPT (four selected edits, 11 improved, 0 regressed) |
 
 The receiving-feedback score is the second of two fresh samples of the same two adopted edits (first sample 0.240 → 0.410, gate-rejected on two regressions; average gain across both samples +0.201). Both samples are in the evidence file.
 
@@ -92,6 +94,20 @@ binding short-answer edit from that bundle was deliberately left out.
 The diagnosing score is a gate **acceptance**: four edits (compare candidate causes and give a direct verdict with one concrete first check instead of stalling on intake questions; side-by-side identification table for competing causes; facts, unverified guesses and missing records kept separate, each with the check that settles it; match the user's language and register) improved all 12 held-out questions, none regressed, gain +0.347. One sample against a low baseline — the old skill stalled on intake questions, and the first edit removed that block.
 
 The brainstorming score is also a gate **acceptance**: four edits (direct short answer first, no clarifying question before it; explicit criteria and one concrete recommendation before options; the single highest-impact clarifying question given directly when asked; no adoption without approval, with operational pitfalls warned first) improved 7 of 12 held-out questions, 5 unchanged, none regressed, gain +0.084. One sample.
+
+The verification and finishing-work scores are gate **acceptances** of
+selected-edit tests on 2026-12-25. Their full bundles that morning were
+gate-rejected (verification 0.233 → 0.229; finishing-work 0.205 → 0.240).
+Verification: two selected edits (separate live evidence from proposed
+checks and name what is missing; answer with the smallest concrete proof
+that distinguishes real state from stale caches or proxies) scored
+0.233 → 0.375, gain +0.142, 10 improved, 2 same, 0 regressed.
+Finishing-work: four selected edits (truthful outcome label first;
+delivered, unverified and remaining work separated; one-line conclusion
+with 3-5 key findings for time-pressed readers; compact summaries that
+preserve caveats, failures and open risks) scored 0.205 → 0.479, gain
++0.274, 11 improved, 1 same, 0 regressed. One sample each; adopted by the
+maintainer's explicit decision on 2026-12-25.
 
 Scores are fraction of strict judge checks passed per answer. They are one sample each — honest numbers, not marketing.
 

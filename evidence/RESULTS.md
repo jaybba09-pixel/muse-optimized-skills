@@ -170,3 +170,22 @@ actually answered. Empty answers are known student instability; the gate
 verdicts stand as recorded. The maintainer adopted both selected-edit sets on
 2026-12-25 by explicit decision after the gate rejections, knowing the
 numbers. One sample each.
+
+## 2026-12-25 morning — verification and finishing-work selected edits
+
+Full-bundle cycles that morning were gate-rejected (verification
+0.233 -> 0.229; finishing-work 0.205 -> 0.240). Selected edits from those
+bundles were then tested alone on the same held-out questions:
+
+| Test | Baseline | Candidate | Improved / Same / Regressed | Verdict |
+|---|---|---|---|---|
+| general-verification, 2 selected edits (edits 2+5) | 0.233 | 0.375 | 10 / 2 / 0 | ACCEPT, adopted 2026-12-25 by maintainer decision |
+| general-finishing-work, 4 selected edits (edits 1+2+4+7) | 0.205 | 0.479 | 11 / 1 / 0 | ACCEPT, adopted 2026-12-25 by maintainer decision |
+
+- Verification gain +0.142: live evidence separated from proposed checks;
+  smallest concrete proof distinguishing real state from stale caches or
+  proxies. One sample.
+- Finishing-work gain +0.274: truthful outcome label first; delivered,
+  unverified and remaining work separated; one-line conclusion with 3-5
+  key findings under time pressure; summaries preserve caveats and risks.
+  One sample.
