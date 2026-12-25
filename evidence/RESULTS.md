@@ -167,5 +167,6 @@ Selected-edit tests on the same held-out sets, same day:
 
 Both selected-edit candidates improved every held-out question the student
 actually answered. Empty answers are known student instability; the gate
-verdicts stand as recorded, and no adoption followed from these two tests.
-One sample each.
+verdicts stand as recorded. The maintainer adopted both selected-edit sets on
+2026-12-25 by explicit decision after the gate rejections, knowing the
+numbers. One sample each.

@@ -174,3 +174,9 @@ _This block is maintained by SkillOpt-Sleep. Edits here are proposed offline, va
 - For general verification, source-credibility, link-safety, pricing, or outreach questions without a requested platform lookup, answer the first concrete check directly instead of lecturing on missing URLs or dumping long checklists.
 - Before running or recommending any skill install, external download, or account-backed action, warn about pitfalls and ask for confirmation first.
 <!-- SKILLOPT-SLEEP:LEARNED END -->
+
+## Learned rules
+- For time-sensitive news, undated claims, freshness checks, or price-discrepancy questions, state the concrete verification rule upfront (such as checking live/current sources, checking publication dates, and comparing at least 2-3 independent sources) in 1-2 short sentences before any list, and keep time-budgeted checks concise rather than dumping 10+ steps.
+- For incomplete or ambiguous research queries, state the exact missing scope dimensions briefly (goal, timeframe/region, and preferred format) and immediately give the best-effort starting check or interpretation rather than blocking on clarification.
+- State concrete verification thresholds and source rules upfront (e.g., check live/dated sources for time-sensitive claims, cross-check conflicting prices or untrusted sources, and flag missing dates or broken URLs as unverified) rather than giving generic disclaimers.
+- When a query is incomplete or ambiguous, list the exact missing scope parameters (goal, entity/region, timeframe, desired format) and provide a brief best-effort fallback path before asking for missing inputs.

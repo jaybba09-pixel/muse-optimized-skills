@@ -26,3 +26,10 @@ description: Use when facing 2+ independent general tasks that can run in parall
 - Classify parallelism vs. sequencing explicitly before answering: state whether tasks run concurrently or sequentially, identify shared files/state/dependencies or rate-limit pools, and explain how to detect blocking dependencies before splitting.
 - For partial failures or tight budgets/timelines, give an actionable salvage and ordering rule: preserve valid completed outputs, isolate and report failed/stalled items, and sequence gating steps ahead of independent parallel batches.
 - Lead with the direct concurrency/sequencing verdict (parallel, sequential, or partial), then explain dependency gates, shared-file contention, rate-limit scope, and partial-failure preservation before listing counts or checks.
+
+## Learned rules
+- On partial failures or tight budgets, preserve completed valid outputs, sequence gating steps ahead of independent batches, halt new workers on rate limits, and report blocked items with a concrete recovery step.
+- Resolve conflicting worker outputs by re-checking the original brief, testing claims against primary evidence and constraints, and reconciling or re-running only the disputed slice.
+- Parallel vs. sequential dispatch: Run independent tasks in parallel only when they do not share mutable files, state, or decision dependencies; run tasks sequentially when one output changes another's decision or touches the same file, and execute small tasks directly when delegation overhead exceeds the work.
+- Worker handoff contract: When delegating a task, specify the concrete goal, required inputs, constraints, expected output format, and non-goals upfront so workers do not drift or omit required context.
+- Partial failure & conflict resolution: If one delegated task stalls, report the failure with a recovery option while preserving valid outputs from healthy tasks; if workers return conflicting answers, re-check against the original prompt, evidence, and explicit criteria before choosing.
