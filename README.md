@@ -26,6 +26,8 @@ Every skill here earned its place through measured evaluation:
 | [general-subagent-driven](skills/general-subagent-driven/SKILL.md) | Delegate to subagents with clear boundaries | 0.354 → 0.295 | 24 (12 train / 12 held-out) | Adopted 2026-12-24 by maintainer decision after gate REJECT |
 | [general-criteria-first](skills/general-criteria-first/SKILL.md) | Define pass/fail criteria before starting work | 0.128 → 0.569 | 24 (12 train / 12 held-out) | Adopted 2026-12-24, gate ACCEPT |
 | [general-executing-plans](skills/general-executing-plans/SKILL.md) | Execute plans with checkpoints, proof, stop conditions | 0.326 → 0.646 | 24 (12 train / 12 held-out) | Adopted 2026-12-24, gate ACCEPT |
+| [general-diagnosing](skills/general-diagnosing/SKILL.md) | Find why something went wrong, evidence before blame | 0.233 → 0.580 | 24 (12 train / 12 held-out) | Adopted 2026-12-25, gate ACCEPT (12/12 improved) |
+| [general-brainstorming](skills/general-brainstorming/SKILL.md) | Explore ideas and decisions before committing | 0.385 → 0.469 | 24 (12 train / 12 held-out) | Adopted 2026-12-25, gate ACCEPT (7 improved, 0 regressed) |
 
 The receiving-feedback score is the second of two fresh samples of the same two adopted edits (first sample 0.240 → 0.410, gate-rejected on two regressions; average gain across both samples +0.201). Both samples are in the evidence file.
 
@@ -56,6 +58,10 @@ prerequisites, dependency order and stopping criteria) improved all 12 held-out
 questions, none regressed, gain +0.320. It is one sample; the full-bundle run
 before it (0.326 → 0.330) was gate-rejected and is in the evidence file. The
 binding short-answer edit from that bundle was deliberately left out.
+
+The diagnosing score is a gate **acceptance**: four edits (compare candidate causes and give a direct verdict with one concrete first check instead of stalling on intake questions; side-by-side identification table for competing causes; facts, unverified guesses and missing records kept separate, each with the check that settles it; match the user's language and register) improved all 12 held-out questions, none regressed, gain +0.347. One sample against a low baseline — the old skill stalled on intake questions, and the first edit removed that block.
+
+The brainstorming score is also a gate **acceptance**: four edits (direct short answer first, no clarifying question before it; explicit criteria and one concrete recommendation before options; the single highest-impact clarifying question given directly when asked; no adoption without approval, with operational pitfalls warned first) improved 7 of 12 held-out questions, 5 unchanged, none regressed, gain +0.084. One sample.
 
 Scores are fraction of strict judge checks passed per answer. They are one sample each — honest numbers, not marketing.
 

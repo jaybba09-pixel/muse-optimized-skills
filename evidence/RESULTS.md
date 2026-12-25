@@ -116,3 +116,21 @@ Rejected skills are listed on purpose: the method only means something if failur
   0 regressed, gate ACCEPT, adopted 2026-12-24. One sample. The binding
   short-answer edit from the rejected bundle was left out.
 | general-requesting-review (second run) | 24 | 0.312 | 0.410 | 11 / 1 / 0 | ACCEPT, adopted 2026-12-24 |
+
+## 2026-12-25 night runs (03:00 IST queue)
+
+| Skill | Questions | Baseline | Candidate | Improved / Same / Regressed | Verdict |
+|---|---|---|---|---|---|
+| general-systematic-debugging | 24 | 0.472 | 0.302 | 0 / 0 / 12 | REJECT, not adopted |
+| general-brainstorming | 24 | 0.385 | 0.469 | 7 / 5 / 0 | ACCEPT, adopted 2026-12-25 |
+| general-diagnosing | 24 | 0.233 | 0.580 | 12 / 0 / 0 | ACCEPT, adopted 2026-12-25 |
+
+- Systematic-debugging candidate regressed on every held-out question: a
+  "compact answer, no checklist" override cut the investigation depth that is
+  this skill's strength. Gate rejection was correct; the shipped skill is
+  unchanged.
+- Brainstorming: direct answer first, explicit criteria with one concrete
+  recommendation, highest-impact clarifying question given directly. One sample.
+- Diagnosing: direct verdict with one concrete first check instead of intake
+  stalling, side-by-side cause table, facts/guesses/missing records separated.
+  One sample against a low baseline.
