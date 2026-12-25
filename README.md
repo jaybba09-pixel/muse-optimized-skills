@@ -30,6 +30,8 @@ Every skill here earned its place through measured evaluation:
 | [general-brainstorming](skills/general-brainstorming/SKILL.md) | Explore ideas and decisions before committing | 0.385 → 0.469 | 24 (12 train / 12 held-out) | Adopted 2026-12-25, gate ACCEPT (7 improved, 0 regressed) |
 | [general-verification](skills/general-verification/SKILL.md) | Evidence before any completion claim | 0.233 → 0.375 | 24 (12 train / 12 held-out) | Adopted 2026-12-25, gate ACCEPT (two selected edits, 10 improved, 0 regressed) |
 | [general-finishing-work](skills/general-finishing-work/SKILL.md) | Finish work: verify, present options, report honestly | 0.205 → 0.479 | 24 (12 train / 12 held-out) | Adopted 2026-12-25, gate ACCEPT (four selected edits, 11 improved, 0 regressed) |
+| [general-using-superpowers](skills/general-using-superpowers/SKILL.md) | Find and invoke the right skill before acting | 0.170 → 0.375 | 24 (12 train / 12 held-out) | Adopted 2026-12-25, gate ACCEPT (three selected edits, 10 improved, 1 regressed — the regression was an empty student answer) |
+| [general-writing-skills](skills/general-writing-skills/SKILL.md) | Write skills from real failures, test them with traps | 0.316 → 0.597 | 24 (12 train / 12 held-out) | Adopted 2026-12-25 by maintainer decision after gate REJECT (three selected edits, 10 improved, 2 regressed — both regressions empty student answers) |
 
 The receiving-feedback score is the second of two fresh samples of the same two adopted edits (first sample 0.240 → 0.410, gate-rejected on two regressions; average gain across both samples +0.201). Both samples are in the evidence file.
 
@@ -108,6 +110,34 @@ with 3-5 key findings for time-pressed readers; compact summaries that
 preserve caveats, failures and open risks) scored 0.205 → 0.479, gain
 +0.274, 11 improved, 1 same, 0 regressed. One sample each; adopted by the
 maintainer's explicit decision on 2026-12-25.
+
+The using-superpowers and writing-skills scores come from cycles on
+2026-12-25 with the new general questions (written for any Muse user, so not
+directly comparable with earlier maintainer-task runs), followed by
+selected-edit tests the same day. Their full bundles were gate-rejected
+(using-superpowers 0.170 → 0.205, 7 improved, 4 regressed;
+writing-skills 0.316 → 0.337, 4 improved, 6 regressed) — in both bundles
+language/format and general-guidance edits took slots away from the real
+lessons. Using-superpowers: three selected edits (state clearly whether to
+pause and invoke a skill discovered mid-task or drop it, by actual scope;
+check applicable skills before acting, process skills before implementation
+skills, honoring explicit user opt-outs; read the current skill version and
+keep execution proportionate to task size) scored 0.170 → 0.375, gain
++0.205, 10 improved, 1 same, 1 regressed — gate **ACCEPT**, the one
+regression forgiven on the large gain, and that regression was an empty
+student answer, not a content failure. Every question the student actually
+answered improved. Writing-skills: three selected edits (ground new skills
+in observed failures, new variant instead of overwriting a shared skill;
+treat all-easy test passes as inconclusive and add adversarial traps,
+re-run the full suite after edits; ablate each rule against hard traps
+before pruning a bloated skill) scored 0.316 → 0.597, gain +0.281,
+10 improved, 0 same, 2 regressed — gate **REJECT**, because two
+regressions always block. Both regressions were empty student answers.
+Honest limit: one held-out question was an empty answer in the baseline
+(0.000 → 0.750), which accounts for roughly +0.063 of the gain; without
+it the gain is still about +0.22. The maintainer adopted both selected-edit
+sets by explicit decision on 2026-12-25, knowing the numbers. One sample
+each.
 
 Scores are fraction of strict judge checks passed per answer. They are one sample each — honest numbers, not marketing.
 

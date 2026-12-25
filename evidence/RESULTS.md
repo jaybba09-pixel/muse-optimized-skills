@@ -189,3 +189,29 @@ bundles were then tested alone on the same held-out questions:
   unverified and remaining work separated; one-line conclusion with 3-5
   key findings under time pressure; summaries preserve caveats and risks.
   One sample.
+
+## 2026-12-25 afternoon — using-superpowers and writing-skills, new general questions
+
+Cycles on new general questions (any Muse user, not maintainer tasks;
+scores not directly comparable with earlier runs). Full bundles were
+gate-rejected; selected edits were then tested alone on the same held-out
+questions:
+
+| Test | Baseline | Candidate | Improved / Same / Regressed | Verdict |
+|---|---|---|---|---|
+| general-using-superpowers, full bundle | 0.170 | 0.205 | 7 / 1 / 4 | REJECT, not adopted |
+| general-writing-skills, full bundle | 0.316 | 0.337 | 4 / 2 / 6 | REJECT, not adopted |
+| general-using-superpowers, 3 selected edits (edits 3+5+6) | 0.170 | 0.375 | 10 / 1 / 1 | ACCEPT, adopted 2026-12-25 by maintainer decision |
+| general-writing-skills, 3 selected edits (edits 5+6+7) | 0.316 | 0.597 | 10 / 0 / 2 | REJECT (2 regressions always block), adopted 2026-12-25 by maintainer decision |
+
+- Using-superpowers gain +0.205: pause-or-drop decision for skills found
+  mid-task; check applicable skills before acting, process before
+  implementation, honor explicit user opt-outs; read the current version,
+  keep execution proportionate. The single regression was an empty student
+  answer; every answered question improved. One sample.
+- Writing-skills gain +0.281: ground skills in observed failures, new
+  variant instead of overwriting; all-easy passes inconclusive, add traps,
+  re-run the full suite; ablate each rule before pruning. Both regressions
+  were empty student answers. Honest limit: one baseline held-out answer
+  was empty (0.000 -> 0.750), about +0.063 of the gain; without it the gain
+  is still about +0.22. One sample.
