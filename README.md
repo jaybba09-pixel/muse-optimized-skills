@@ -23,7 +23,7 @@ Every skill here earned its place through measured evaluation:
 | [general-agent-reach](skills/general-agent-reach/SKILL.md) | Reach the outside world and verify what you find | 0.052 → 0.153 | 32 (20 train / 12 held-out) | Adopted 2026-12-24 |
 | [general-receiving-feedback](skills/general-receiving-feedback/SKILL.md) | Take feedback, correct false premises with evidence | 0.240 → 0.472 | 24 (12 train / 12 held-out) | Adopted 2026-12-24 |
 | [general-dispatching-parallel](skills/general-dispatching-parallel/SKILL.md) | Split work to run in parallel, verdict first | 0.215 → 0.274 | 24 (12 train / 12 held-out) | Adopted 2026-12-24 by maintainer decision after gate REJECT |
-| [general-subagent-driven](skills/general-subagent-driven/SKILL.md) | Delegate to subagents with clear boundaries | 0.354 → 0.295 | 24 (12 train / 12 held-out) | Adopted 2026-12-24 by maintainer decision after gate REJECT |
+| [general-subagent-driven](skills/general-subagent-driven/SKILL.md) | Delegate to subagents with clear boundaries | 0.354 → 0.295, then 0.326 → 0.490 on new general questions | 24 (12 train / 12 held-out), both runs | Adopted 2026-12-24 by maintainer decision after gate REJECT; updated 2026-12-25 (second run gate ACCEPT, 10 improved, 0 regressed; three of six proposed edits adopted by maintainer decision, format edit left out) |
 | [general-criteria-first](skills/general-criteria-first/SKILL.md) | Define pass/fail criteria before starting work | 0.128 → 0.569 | 24 (12 train / 12 held-out) | Adopted 2026-12-24, gate ACCEPT |
 | [general-executing-plans](skills/general-executing-plans/SKILL.md) | Execute plans with checkpoints, proof, stop conditions | 0.326 → 0.646 | 24 (12 train / 12 held-out) | Adopted 2026-12-24, gate ACCEPT |
 | [general-diagnosing](skills/general-diagnosing/SKILL.md) | Find why something went wrong, evidence before blame | 0.233 → 0.580 | 24 (12 train / 12 held-out) | Adopted 2026-12-25, gate ACCEPT (12/12 improved) |
@@ -42,6 +42,16 @@ anyway, knowing the rejection, judging the edits to be real lessons from use tha
 keyword-check judge measures poorly — boundary-heavy answers lose judge keywords even
 when the answer is better — compounded by student identity-declaration instability on
 three questions. Recorded here rather than hidden.
+
+A second subagent-driven run on 2026-12-25 used new general questions (written for
+any Muse user, not from the maintainer's own tasks, so scores are not directly
+comparable with the first run): the full bundle scored 0.326 → 0.490, 10 improved,
+0 regressed, gate **ACCEPT**. The maintainer adopted three of the six proposed edits
+(minimum delegation brief plus a criteria-based rule for mid-task questions; explicit
+intervention and ownership rules; practical scope/verification/autonomy rules instead
+of absolutes) and deliberately left out the answer-format edit and the language and
+general-guidance edits. The adopted combination itself was not separately measured;
+the 0.490 is the full bundle's score, one sample.
 
 The criteria-first score is a gate **acceptance**: three selected edits (direct
 complete answer in the opening lines; concrete pass/fail criteria and failure

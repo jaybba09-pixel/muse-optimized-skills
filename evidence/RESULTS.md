@@ -134,3 +134,38 @@ Rejected skills are listed on purpose: the method only means something if failur
 - Diagnosing: direct verdict with one concrete first check instead of intake
   stalling, side-by-side cause table, facts/guesses/missing records separated.
   One sample against a low baseline.
+
+## 2026-12-25 — new general questions (any Muse user, not maintainer tasks)
+
+Question style changed: scenarios any Muse user could face, teacher instructed
+to propose improvements for general users. Scores below are not directly
+comparable with earlier runs on maintainer-task questions.
+
+| Skill | Questions | Baseline | Candidate | Improved / Same / Regressed | Verdict |
+|---|---|---|---|---|---|
+| general-dispatching-parallel | 24 | 0.344 | 0.434 | 6 / 5 / 1 | REJECT (gain +0.090 below the 0.10 one-regression forgiveness threshold), not adopted |
+| general-subagent-driven | 24 | 0.326 | 0.490 | 10 / 2 / 0 | ACCEPT (full bundle); 3 of 6 edits adopted 2026-12-25 by maintainer decision, format edit left out |
+| general-agent-reach | 24 | 0.212 | 0.188 | 3 / 2 / 7 | REJECT, not adopted |
+
+- Dispatching-parallel: verdict-first dispatch decision, minimal worker brief,
+  partial-failure salvage, conflict resolution. Only one held-out question
+  regressed, slightly; the gate rejection is a threshold miss, not evidence
+  against the direction. One sample.
+- Subagent-driven: minimum delegation brief with a criteria-based rule for
+  mid-task worker questions, explicit intervention/ownership rules, practical
+  autonomy trade-offs. The adopted three-edit combination was not separately
+  measured; 0.490 is the full six-edit bundle. One sample.
+- Agent-reach: a "keep it short, 1-2 sentences" binding edit lost again —
+  seven held-out questions regressed. Gate rejection was correct.
+
+Selected-edit tests on the same held-out sets, same day:
+
+| Test | Baseline | Candidate | Improved / Same / Regressed | Verdict |
+|---|---|---|---|---|
+| general-dispatching-parallel, 5 selected edits | 0.344 | 0.590 | 10 / 0 / 2 | REJECT (2 regressions always block); both regressions were empty student answers, not content failures |
+| general-agent-reach, 4 selected edits | 0.212 | 0.347 | 9 / 0 / 3 | REJECT (2+ regressions always block); all three regressions were empty student answers |
+
+Both selected-edit candidates improved every held-out question the student
+actually answered. Empty answers are known student instability; the gate
+verdicts stand as recorded, and no adoption followed from these two tests.
+One sample each.
