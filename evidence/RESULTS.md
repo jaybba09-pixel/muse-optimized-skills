@@ -215,3 +215,28 @@ questions:
   were empty student answers. Honest limit: one baseline held-out answer
   was empty (0.000 -> 0.750), about +0.063 of the gain; without it the gain
   is still about +0.22. One sample.
+
+## 2026-12-25 afternoon — writing-plans, new general questions
+
+Cycle on new general questions (any Muse user, not maintainer tasks).
+The skill already had a high baseline (0.778, 8 of 12 held-out answers at
+1.000). Full bundle gate-rejected; six selected edits (the two
+answer-format constraint edits left out) were then tested alone on the
+same held-out questions:
+
+| Test | Baseline | Candidate | Improved / Same / Regressed | Verdict |
+|---|---|---|---|---|
+| general-writing-plans, full bundle (8 edits) | 0.778 | 0.490 | 2 / 2 / 8 | REJECT, not adopted |
+| general-writing-plans, 6 selected edits (edits 2+3+4+6+7+8) | 0.778 | 0.674 | 4 / 0 / 8 | REJECT, adopted 2026-12-25 by maintainer decision |
+
+- Selected-edit gain -0.104: the edits did not raise the measured score
+  on this high baseline. One regression was an empty student answer
+  (1.000 -> 0.000); removing it the candidate is still about 0.730,
+  below baseline. One baseline held-out answer was empty
+  (0.000 -> 0.667), so part of the improvement came from filling an
+  empty answer, not from the edits. Real improvements landed on the
+  weak-baseline questions (checkable-deliverable and step-size rules).
+  The maintainer liked all eight proposed improvements, left out the
+  two format-constraint edits, and adopted the other six knowing the
+  numbers. Shipped on the high baseline and maintainer judgment, not
+  on a measured gain. One sample.

@@ -32,6 +32,7 @@ Every skill here earned its place through measured evaluation:
 | [general-finishing-work](skills/general-finishing-work/SKILL.md) | Finish work: verify, present options, report honestly | 0.205 → 0.479 | 24 (12 train / 12 held-out) | Adopted 2026-12-25, gate ACCEPT (four selected edits, 11 improved, 0 regressed) |
 | [general-using-superpowers](skills/general-using-superpowers/SKILL.md) | Find and invoke the right skill before acting | 0.170 → 0.375 | 24 (12 train / 12 held-out) | Adopted 2026-12-25, gate ACCEPT (three selected edits, 10 improved, 1 regressed — the regression was an empty student answer) |
 | [general-writing-skills](skills/general-writing-skills/SKILL.md) | Write skills from real failures, test them with traps | 0.316 → 0.597 | 24 (12 train / 12 held-out) | Adopted 2026-12-25 by maintainer decision after gate REJECT (three selected edits, 10 improved, 2 regressed — both regressions empty student answers) |
+| [general-writing-plans](skills/general-writing-plans/SKILL.md) | Write plans someone with no context can execute | 0.778 → 0.674 | 24 (12 train / 12 held-out) | Adopted 2026-12-25 by maintainer decision after gate REJECT (six selected edits, 4 improved, 8 regressed — one regression an empty student answer; high baseline, edits did not raise the measured score) |
 
 The receiving-feedback score is the second of two fresh samples of the same two adopted edits (first sample 0.240 → 0.410, gate-rejected on two regressions; average gain across both samples +0.201). Both samples are in the evidence file.
 
@@ -138,6 +139,29 @@ Honest limit: one held-out question was an empty answer in the baseline
 it the gain is still about +0.22. The maintainer adopted both selected-edit
 sets by explicit decision on 2026-12-25, knowing the numbers. One sample
 each.
+
+The writing-plans score is a gate **rejection** on a high baseline, recorded
+plainly: the skill as it stood already scored 0.778 on new general questions
+(8 of 12 held-out answers at a perfect 1.000). The full bundle of eight
+proposed edits scored 0.778 → 0.490, gain −0.288, 2 improved, 8 regressed —
+gate REJECT; the two answer-format constraint edits shortened answers and cut
+judge checks. Six selected edits (clarify a vague goal before planning and
+list the missing decision dimensions; state the checkable-deliverable test for
+step size; label uncertain time/cost as an estimate with assumptions instead
+of promising a date; clarify goals, scope, deadlines and success criteria
+before writing; decompose coarse tasks into verifiable steps and separate
+tentative estimates from confirmed deadlines; triage mid-task ideas into a
+backlog instead of derailing the plan) scored 0.778 → 0.674, gain −0.104,
+4 improved, 0 same, 8 regressed — gate **REJECT** again. One regression was
+an empty student answer (1.000 → 0.000); removing it, the candidate is still
+about 0.730, below baseline. Honest limit the other way: one baseline
+held-out answer was empty (0.000 → 0.667 in the selected-edit test), so part
+of the improvement came from filling an empty answer, not from the edits.
+The maintainer liked all eight proposed improvements, left out the two
+format-constraint edits, and adopted the other six by explicit decision on
+2026-12-25, knowing the measured score did not improve. This skill is shipped
+on the strength of its high baseline and the maintainer's judgment, not on a
+measured gain. One sample.
 
 Scores are fraction of strict judge checks passed per answer. They are one sample each — honest numbers, not marketing.
 
