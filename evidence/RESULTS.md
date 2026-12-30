@@ -240,3 +240,43 @@ same held-out questions:
   two format-constraint edits, and adopted the other six knowing the
   numbers. Shipped on the high baseline and maintainer judgment, not
   on a measured gain. One sample.
+
+## 2026-12-25 cycles, 2026-12-30 selected-edit tests — hyperframes, open-montage, reverse-engineer-anything
+
+Cycles on new general questions (any Muse user, not maintainer tasks).
+All three full bundles were gate-rejected; selected edits were then tested
+alone on the same held-out questions on 2026-12-30:
+
+| Test | Baseline | Candidate | Improved / Same / Regressed | Verdict |
+|---|---|---|---|---|
+| general-hyperframes, full bundle (skill / memory) | 0.233 | 0.229 / 0.267 | 4 / 2 / 6, 6 / 4 / 2 | REJECT, not adopted |
+| general-open-montage, full bundle (skill / memory) | 0.486 | 0.524 / 0.448 | 6 / 2 / 4, 5 / 1 / 6 | REJECT, not adopted |
+| general-reverse-engineer-anything, full bundle (skill / memory) | 0.295 | 0.292 / 0.299 | 4 / 4 / 4, 6 / 1 / 5 | REJECT, not adopted |
+| general-hyperframes, 3 selected edits (edits 5+6+8) | 0.233 | 0.430 | 12 / 0 / 0 | ACCEPT, adopted 2026-12-30 by maintainer decision |
+| general-open-montage, 3 selected edits (edits 1+2+3) | 0.486 | 0.757 | 10 / 0 / 2 | REJECT (2 regressions always block), adopted 2026-12-30 by maintainer decision |
+| general-reverse-engineer-anything, 4 selected edits (edits 3+5+6+7) | 0.295 | 0.528 | 11 / 1 / 0 | ACCEPT, adopted 2026-12-30 by maintainer decision |
+
+- Hyperframes gain +0.198: no usage-note/telemetry/account-linking
+  disclaimers prepended, direct answer in the user's language, explicit
+  constraints honored; clarifying questions and stated assumptions for
+  underspecified requests; final render held for preview approval, recent
+  manual edits inspected first. The HyperFrames usage-note beacon was
+  never sent during evaluation. Cycle 140,349 tokens, selected-edit test
+  32,496. One sample.
+- Open-montage gain +0.271: user-specific caveats overridden for general
+  users with a concrete default pipeline plan; concrete pipeline mapping
+  with trade-offs and dubbing lip-sync limits; explicit approval before
+  generated-footage substitution or spend beyond the free path, paid
+  retries halted after a charged failure. Gate REJECT only because two
+  regressions always block; both were small drops on perfect-score
+  questions (1.000 -> 0.833, 1.000 -> 0.750), no empty answers. Adopted
+  by maintainer decision knowing the rejection. Cycle 125,885 tokens,
+  selected-edit test 26,799. One sample.
+- Reverse-engineer-anything gain +0.233: observations/inferences/unknowns
+  separated, direct answer when simpler evidence settles it; read-only
+  evidence-backed inspection first, concrete version diffs, summary before
+  massive files; diagnose before mutating state, check run status before
+  retry; scope/constraints/non-goals before recreating an artifact. No
+  original-vs-general comparison was run for this skill, by maintainer
+  decision. Cycle 460,148 tokens (514-line skill), selected-edit test
+  112,110. One sample.

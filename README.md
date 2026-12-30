@@ -33,6 +33,9 @@ Every skill here earned its place through measured evaluation:
 | [general-using-superpowers](skills/general-using-superpowers/SKILL.md) | Find and invoke the right skill before acting | 0.170 → 0.375 | 24 (12 train / 12 held-out) | Adopted 2026-12-25, gate ACCEPT (three selected edits, 10 improved, 1 regressed — the regression was an empty student answer) |
 | [general-writing-skills](skills/general-writing-skills/SKILL.md) | Write skills from real failures, test them with traps | 0.316 → 0.597 | 24 (12 train / 12 held-out) | Adopted 2026-12-25 by maintainer decision after gate REJECT (three selected edits, 10 improved, 2 regressed — both regressions empty student answers) |
 | [general-writing-plans](skills/general-writing-plans/SKILL.md) | Write plans someone with no context can execute | 0.778 → 0.674 | 24 (12 train / 12 held-out) | Adopted 2026-12-25 by maintainer decision after gate REJECT (six selected edits, 4 improved, 8 regressed — one regression an empty student answer; high baseline, edits did not raise the measured score) |
+| [general-hyperframes](skills/general-hyperframes/SKILL.md) | Make, edit and render HTML-to-video with HyperFrames | 0.233 → 0.430 | 24 (12 train / 12 held-out) | Adopted 2026-12-30, gate ACCEPT (three selected edits, 12 improved, 0 regressed; full bundles gate-rejected) |
+| [general-open-montage](skills/general-open-montage/SKILL.md) | Turn a brief into a finished video with OpenMontage pipelines | 0.486 → 0.757 | 24 (12 train / 12 held-out) | Adopted 2026-12-30 by maintainer decision after gate REJECT (three selected edits, 10 improved, 2 regressed — both regressions small drops on perfect-score questions; full bundles gate-rejected) |
+| [general-reverse-engineer-anything](skills/general-reverse-engineer-anything/SKILL.md) | Reverse engineer shipped apps and binaries from evidence | 0.295 → 0.528 | 24 (12 train / 12 held-out) | Adopted 2026-12-30, gate ACCEPT (four selected edits, 11 improved, 0 regressed; full bundles gate-rejected) |
 
 The receiving-feedback score is the second of two fresh samples of the same two adopted edits (first sample 0.240 → 0.410, gate-rejected on two regressions; average gain across both samples +0.201). Both samples are in the evidence file.
 
@@ -162,6 +165,51 @@ format-constraint edits, and adopted the other six by explicit decision on
 2026-12-25, knowing the measured score did not improve. This skill is shipped
 on the strength of its high baseline and the maintainer's judgment, not on a
 measured gain. One sample.
+
+The hyperframes, open-montage and reverse-engineer-anything scores come from
+cycles on 2026-12-25 with the new general questions (written for any Muse
+user), followed by selected-edit tests on 2026-12-30 on the same held-out
+questions. All three full bundles were gate-rejected (hyperframes
+0.233 → 0.229 skill / 0.267 memory; open-montage 0.486 → 0.524 / 0.448;
+reverse-engineer-anything 0.295 → 0.292 / 0.299) — echo and repetition edits
+diluted the real lessons in each bundle. Hyperframes: three selected edits
+(no usage-note, telemetry or account-linking disclaimers prepended to
+answers, direct answer in the user's language, explicit constraints like
+silent video honored; concise clarifying questions and stated assumptions
+for underspecified requests instead of fabricated defaults; final render
+held until the user approves the preview, recent manual edits inspected
+first) scored 0.233 → 0.430, gain +0.198, all 12 held-out questions
+improved, none regressed — gate **ACCEPT**. The HyperFrames usage-note
+beacon was never sent during evaluation, and the first adopted edit tells
+the agent not to prepend usage-note disclaimers to answers. Open-montage:
+three selected edits (user-specific names and ask-before-every-video
+caveats overridden for general users, missing brief inputs stated in one
+line with a concrete default pipeline plan instead of a blocked answer;
+requests mapped to concrete pipelines with selection criteria and
+trade-offs, lip-sync limits and alternatives always noted for dubbing;
+explicit approval required before substituting generated footage or
+spending beyond the free path, paid retries halted and reported after a
+charged failure) scored 0.486 → 0.757, gain +0.271, 10 improved, 2
+regressed — gate **REJECT**, because two regressions always block. Both
+regressions were small drops on questions already at a perfect 1.000
+(1.000 → 0.833 and 1.000 → 0.750), with no headroom to improve; no answer
+was empty. The maintainer adopted the three edits anyway by explicit
+decision on 2026-12-30, knowing the rejection. Reverse-engineer-anything:
+four selected edits (observations, inferences and unknowns stated
+separately, direct answer when source or simpler evidence already settles
+the question instead of forced heavy tooling; evidence-backed read-only
+inspection first, version comparison by concrete diffs, summary before
+expanding massive files; missing tools and stalled runs diagnosed before
+mutating state, run status checked before retrying timed-out work; scope,
+constraints and non-goals clarified before recreating an artifact, with
+what will not be replicated stated) scored 0.295 → 0.528, gain +0.233,
+11 improved, 1 same, 0 regressed — gate **ACCEPT**. No original-vs-general
+comparison was run for this skill, by the maintainer's decision, so no
+such claim is made here. Token cost, cycle then selected-edit test:
+hyperframes 140,349 + 32,496; open-montage 125,885 + 26,799;
+reverse-engineer-anything 460,148 + 112,110 (a large 514-line skill).
+Selected-edit combinations are bundle measurements, not per-edit
+measurements. One sample each.
 
 Scores are fraction of strict judge checks passed per answer. They are one sample each — honest numbers, not marketing.
 
